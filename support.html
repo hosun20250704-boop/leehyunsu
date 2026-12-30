@@ -8,7 +8,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="후원 | 동네청년 이현수">
 <meta property="og:description" content="북구의회의원이현수후원회 계좌, 세액공제, 영수증 발급 안내입니다.">
-<meta property="og:image" content="https://leehyunsu.netlify.app/images/og.jpg">
+<meta property="og:image" content="https://xn--2e0bz81a0nd1ygu6u.com/images/og.jpg">
+<link rel="canonical" href="https://xn--2e0bz81a0nd1ygu6u.com/support.html">
 <meta name="theme-color" content="#cecfd1">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/pretendard.woff2" as="font" type="font/woff2" crossorigin>
@@ -93,18 +94,18 @@
       <label>금액 (원)<input name="money" inputmode="numeric" placeholder="100,000"></label>
       <label>보낸 곳<select name="bank"><option>신협</option><option>MG새마을금고</option></select></label>
       <label>전화번호<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></label>
-      <div class="sp-rrn">
+      <div class="sp-rrn" hidden>
         <label for="rrn">주민등록번호 (선택)</label>
         <input id="rrn" name="rrn" type="password" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="숫자 13자리" aria-describedby="rrn-help">
         <button type="button" data-rrn aria-pressed="false">번호 보기</button>
         <p class="sp-small" id="rrn-help">적으면 후원회가 연말정산 간소화 서비스에 등록할 때 씁니다. 적지 않아도 영수증을 요청할 수 있습니다.</p>
       </div>
       <details class="sp-terms"><summary>개인정보 수집과 이용 안내</summary>
-        <p>수집하는 곳: 북구의회의원이현수후원회<br>목적: 정치자금영수증 발급, 후원 내역 확인, 국세청 기부금 신고<br>항목: 이름, 전화번호, 입금한 날, 금액, 보낸 곳. 적으신 경우 주민등록번호<br>보유 기간: 5년<br>동의하지 않을 수 있습니다. 그러면 영수증은 전화로 문의해 주세요.</p></details>
+        <p>수집하는 곳: 북구의회의원이현수후원회<br>목적: 정치자금영수증 발급, 후원 내역 확인, 국세청 기부금 신고<br>항목: 이름, 전화번호, 입금한 날, 금액, 보낸 곳<span hidden>. 적으신 경우 주민등록번호</span><br>보유 기간: 5년<br>동의하지 않을 수 있습니다. 그러면 영수증은 전화로 문의해 주세요.</p></details>
       <label class="sp-ok"><input name="ok" type="checkbox"> 개인정보 수집과 이용에 동의합니다.</label>
       <button class="btn">영수증 요청 문자 만들기</button>
       <p class="sp-err" role="alert"></p>
-      <p class="sp-small">문자 앱이 열리고 내용이 채워집니다. 받는 사람을 확인하고 직접 보내 주세요. 이 홈페이지에는 저장되지 않습니다. 주민등록번호를 적었다면 보낸 뒤 휴대전화에서 그 문자를 지워 주세요. 문자로 보내기 꺼려지면 <a href="tel:01066563329">전화</a>로 알려 주셔도 됩니다.</p>
+      <p class="sp-small">문자 앱이 열리고 내용이 채워집니다. 받는 사람을 확인하고 직접 보내 주세요. 이 홈페이지에는 저장되지 않습니다. <span hidden>주민등록번호를 적었다면 보낸 뒤 휴대전화에서 그 문자를 지워 주세요. </span>주민등록번호는 문자에 적지 마세요. 문자로 보내기 꺼려지면 <a href="tel:01066563329">전화</a>로 알려 주셔도 됩니다.</p>
     </form>
   </section>
 

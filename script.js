@@ -182,6 +182,7 @@ if ($('[data-post]')) {
   } else {
     const p = POSTS[i];
     document.title = p.title + ' | 동네청년 이현수';
+    const canon = $('link[rel=canonical]'); if (canon) canon.href = new URL(href(p), canon.href).href;
     const m = meta(p); if (p.dong.length) m.append(' ' + p.dong.join(', ')); if (p.status) m.append(' (' + p.status + ')');
     box.append(m, el('h1', '', p.title), el('p', 'lead', p.summary));
     (p.images || []).forEach(s => { const im = el('img'); im.src = s; im.alt = p.title; box.append(im); });
