@@ -30,7 +30,7 @@
 .sp-steps li strong{font-size:26px;font-weight:800;letter-spacing:-.04em}
 .sp-form{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;background:var(--shirt);margin-top:60px;padding:clamp(24px,3.4vw,48px)}
 .sp-form label{font-weight:700}
-.sp-form input,.sp-form select{display:block;width:100%;height:54px;margin-top:8px;border:2px solid var(--navy);border-radius:0;background:#fff;color:var(--navy);font:500 18px SUIT,sans-serif;padding:0 14px}
+.sp-form input,.sp-form select{display:block;width:100%;height:54px;margin-top:8px;border:2px solid var(--navy);border-radius:0;background:#fff;color:var(--navy);font:500 18px Pretendard,sans-serif;padding:0 14px}
 .sp-form .btn{grid-column:1/-1;justify-self:start;margin-top:10px}
 .sp-form p{grid-column:1/-1;margin:0}
 .sp-form .sp-err{color:var(--tie);font-weight:700}
@@ -58,8 +58,21 @@
 .sp-chips button[aria-pressed=true]{background:var(--tie);border-color:var(--tie);color:#fff}
 .sp-own{display:block;font-weight:700;margin-top:22px;max-width:420px}
 .sp-own[hidden]{display:none}
-.sp-own input{display:block;width:100%;height:58px;margin-top:8px;border:2px solid var(--navy);border-radius:0;background:#fff;font:600 20px SUIT,sans-serif;padding:0 14px;color:var(--navy)}
+.sp-own input{display:block;width:100%;height:58px;margin-top:8px;border:2px solid var(--navy);border-radius:0;background:#fff;font:600 20px Pretendard,sans-serif;padding:0 14px;color:var(--navy)}
 .sp-sum{margin-top:24px;font-size:clamp(19px,1.7vw,24px);font-weight:600;letter-spacing:-.03em;min-height:1.75em}
 .sp-online .btn{margin-top:18px;font-size:20px;padding:18px 34px}
 .sp-pay h3{margin-top:38px;font-size:24px;font-weight:800;letter-spacing:-.035em}
 @media(max-width:900px){.sp-chips{grid-template-columns:repeat(6,1fr)}.sp-chips button{grid-column:span 2;height:66px}.sp-chips button:nth-child(n+4){grid-column:span 3}}
+
+/* 영수증 양식: 전화번호, 주민등록번호, 동의 */
+.sp-form label:nth-of-type(5){grid-column:span 2}
+.sp-rrn{grid-column:span 2;display:grid;grid-template-columns:1fr auto;align-content:start}
+.sp-rrn label{grid-column:1/-1}
+.sp-rrn button{border:2px solid var(--navy);border-left:0;background:#fff;height:54px;margin-top:8px;padding:0 18px;font-size:16px;font-weight:700}
+.sp-rrn .sp-small{grid-column:1/-1;margin-top:8px}
+.sp-terms{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:16px}
+.sp-terms summary{cursor:pointer;font-weight:700}
+.sp-terms p{margin-top:10px;font-size:16px;line-height:1.75;color:var(--slate)}
+.sp-form .sp-ok{grid-column:1/-1;display:flex;align-items:center;gap:12px;cursor:pointer}
+.sp-form .sp-ok input{width:24px;height:24px;margin:0;accent-color:var(--tie);flex:none}
+@media(max-width:480px){.sp-form label:nth-of-type(5),.sp-rrn{grid-column:1/-1}}
