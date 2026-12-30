@@ -1,0 +1,107 @@
+/* 글꼴, 글씨 크기, 페이지 폭, 제목 입체 효과. style.css와 support.css 뒤에 불러온다. */
+@font-face{font-family:Pretendard;src:url(fonts/pretendard.woff2) format("woff2");font-weight:45 920;font-display:swap}
+:root{
+  --page:1200px;                       /* 내용이 들어가는 최대 폭 */
+  --pad:max(clamp(20px,5vw,72px),calc((100vw - var(--page))/2));
+  --gap:clamp(64px,7vw,104px);         /* 구역 위아래 여백 */
+  --t1:clamp(38px,4.6vw,62px);         /* 페이지 제목 */
+  --t2:clamp(29px,3.2vw,44px);         /* 구역 제목 */
+  --t3:clamp(20px,1.6vw,23px)          /* 글 제목 */
+}
+body,.field input,.field textarea,.sp-form input,.sp-form select,.sp-own input{font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body{font-size:18px;line-height:1.72;letter-spacing:-.012em}
+
+/* 크기 */
+nav a{font-size:18px}
+.brand{font-size:25px}
+h1{font-size:clamp(46px,min(6.3vw,13vh),94px);font-weight:800;line-height:1.2;letter-spacing:-.035em}
+h2{font-size:var(--t2);line-height:1.28;letter-spacing:-.03em}
+.hero-sub{font-size:clamp(20px,1.7vw,25px)}
+.hero-who{font-size:18px}
+.page-h,.greeting .page-h,.sponsor .page-h{font-size:var(--t1);font-weight:800;letter-spacing:-.035em;line-height:1.24}
+.ask h2{font-size:clamp(34px,4.2vw,58px);font-weight:800}
+.work-body h2{font-size:clamp(28px,2.8vw,40px)}
+.feed strong,.item strong{font-size:var(--t3);font-weight:700;letter-spacing:-.025em;line-height:1.42}
+.feed .big strong{font-size:clamp(25px,2.6vw,36px);line-height:1.3}
+.feed .meta,.item .meta,.issues time,.dong-row span{font-size:16px}
+.issues strong,.dong-row strong{font-size:var(--t3)}
+.log strong{font-size:clamp(22px,2vw,28px);font-weight:700;letter-spacing:-.025em;line-height:1.38}
+.dong-row b{font-size:clamp(38px,4vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1.2}
+.dong-tabs button{font-size:clamp(34px,5.4vw,74px);font-weight:800;letter-spacing:-.045em;line-height:1.25}
+.dong-tabs button[aria-pressed=true]{box-shadow:inset 0 -6px var(--tie)}
+.dong-intro{font-size:clamp(20px,1.9vw,26px);line-height:1.55}
+.dong-cols h2{font-size:clamp(24px,2.1vw,30px)}
+.roots p:first-child{font-size:clamp(27px,3.4vw,46px);letter-spacing:-.03em;line-height:1.46}
+.roots strong{font-weight:800}
+.profile-now li{font-size:clamp(20px,1.9vw,27px);letter-spacing:-.025em;padding:7px 0}
+.follow a{font-size:clamp(24px,2.3vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.7}
+.post h1{font-size:clamp(32px,3.9vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1.3}
+.post .lead{font-size:clamp(20px,1.6vw,23px)}
+.report .phone{font-size:clamp(38px,6vw,80px);font-weight:800;letter-spacing:-.04em}
+.sp-msg{font-size:clamp(20px,1.7vw,25px)}
+.sp-acc .num{font-size:clamp(28px,3.1vw,44px);font-weight:800;letter-spacing:-.03em}
+.sp-back strong{font-size:clamp(46px,5.2vw,76px);font-weight:800;letter-spacing:-.045em}
+.account .num{font-size:clamp(25px,2.6vw,36px)}
+
+/* 여백과 폭 */
+.latest,.scenes,.ask,.roots,.profile,.follow,.sp-calc,.sp-faq,.sp-steps{padding-top:var(--gap);padding-bottom:var(--gap)}
+.greeting{padding-top:var(--gap);padding-bottom:var(--gap);gap:clamp(40px,7vw,96px);align-items:center}
+.greeting img{max-width:460px;justify-self:end}
+.page{padding-top:clamp(48px,5vw,76px);padding-bottom:var(--gap)}
+.page.now{padding-bottom:0}
+.sp-acc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sp-acc>.sp-red{padding-right:24px}
+.sp-acc>.sp-navy{padding-left:clamp(28px,4vw,56px)}
+.field input,.field textarea{font-size:18px;font-weight:500;line-height:1.6}
+.head{margin-bottom:36px}
+.feed{gap:48px clamp(20px,2.4vw,34px)}
+.dongs{padding-top:var(--gap);padding-bottom:var(--gap)}
+.dongs h2{margin-bottom:34px}
+.dong-row{margin:0 var(--pad);min-height:330px}
+.dong-row a{padding:28px clamp(20px,2.4vw,34px) 30px}
+.work-body{padding-top:var(--gap);padding-bottom:var(--gap)}
+.dong-body{padding-top:clamp(44px,5vw,68px);padding-bottom:var(--gap)}
+.page.post,.post{max-width:none;padding-left:max(clamp(20px,5vw,72px),calc((100vw - 860px)/2));padding-right:max(clamp(20px,5vw,72px),calc((100vw - 860px)/2))}
+.hero{max-height:860px}
+.hero-photo{right:max(1vw,calc(50vw - 690px))}
+
+/* 제목 입체 효과: 위에서 빛을 받은 면과 아래로 떨어지는 그림자 */
+.hero h1 span,.page-h,.post h1,.latest h2,.dongs h2,.scenes h2,.profile>h2,.follow h2,.sp-calc h2,.sp-steps h2,.sp-faq h2,.sp-pay h2,.greeting h1{
+  background:linear-gradient(178deg,#474e7c 8%,#1f2340 52%,#0f1122 92%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 1px 0 rgba(255,255,255,.95)) drop-shadow(0 .035em .035em rgba(18,21,42,.34));padding-bottom:.06em
+}
+.navy .page-h,.report .page-h,.ask h2,.work-body h2,.roots p:first-child,.report .phone{
+  background:linear-gradient(178deg,#fff 30%,#e6e8f0 62%,#b9bed0 96%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 1px 0 rgba(0,0,0,.42)) drop-shadow(0 .06em .07em rgba(0,0,0,.42));padding-bottom:.06em
+}
+.report .page-h,.ask h2,.report .phone{background-image:linear-gradient(178deg,#fff 34%,#fbeef0 64%,#ecc9cf 96%)}
+.sp-acc .num{text-shadow:0 1px 0 rgba(0,0,0,.42),0 .05em .09em rgba(0,0,0,.42)}
+.sp-back strong{width:max-content;max-width:100%;
+  background:linear-gradient(178deg,#d23a58 10%,#a61d38 52%,#741023 94%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 1px 0 #fff) drop-shadow(0 .035em .035em rgba(90,10,28,.34))
+}
+.dong-row b{text-shadow:0 1px 0 rgba(0,0,0,.42),0 .05em .09em rgba(0,0,0,.42)}
+.dong-row a:nth-child(3) b{text-shadow:0 1px 0 #fff,0 .045em .06em rgba(18,21,42,.32)}
+.dong-tabs button[aria-pressed=true]{text-shadow:0 1px 0 #fff,0 .045em .06em rgba(18,21,42,.32)}
+.hero-name,.brand{text-shadow:0 1px 0 rgba(255,255,255,.9)}
+
+/* 두 줄 제목도 줄마다 같은 빛을 받게 한다 */
+.page-h,.post h1,h2,.roots p:first-child{background-size:100% 1lh!important}
+
+@media(max-width:900px),(max-aspect-ratio:1/1){
+  .hero{max-height:none}
+  .hero-photo{right:auto}
+  h1{font-size:clamp(44px,13.2vw,104px)}
+}
+@media(max-width:900px){
+  body{font-size:17px}
+  nav a{font-size:20px}
+  .greeting img{max-width:none;justify-self:stretch}
+  .dong-row{min-height:0}.dong-row a{min-height:180px;padding:24px}
+  .dong-tabs button{font-size:8.4vw}
+  .sp-acc{grid-template-columns:1fr}.sp-acc>.sp-navy{padding-left:var(--pad)}
+}
+/* 고대비 화면과 인쇄에서는 입체 효과를 끈다 */
+@media(forced-colors:active){h1,h1 span,h2,.page-h,.phone,.num,.roots p,.sp-back strong{background:none!important;color:CanvasText!important;filter:none!important}}
+@media print{h1,h1 span,h2,.page-h,.phone,.num,.roots p,.sp-back strong{background:none!important;color:#1a1d30!important;filter:none!important}}
+.btn[hidden]{display:none}
