@@ -185,7 +185,13 @@ if ($('[data-post]')) {
     const canon = $('link[rel=canonical]'); if (canon) canon.href = new URL(href(p), canon.href).href;
     const m = meta(p); if (p.dong.length) m.append(' ' + p.dong.join(', ')); if (p.status) m.append(' (' + p.status + ')');
     box.append(m, el('h1', '', p.title), el('p', 'lead', p.summary));
-    (p.images || []).forEach(s => { const im = el('img'); im.src = s; im.alt = p.title; box.append(im); });
+    (p.images || []).forEach(s => { const im = el('img'); im.onload = () => im.classList.toggle('tall', im.naturalHeight > im.naturalWidth * 1.3); im.src = s; im.alt = p.title; box.append(im); });
+    if (p.video?.src) {
+      const fig = el('figure', 'film'), v = el('video');
+      Object.assign(v, { src: p.video.src, poster: p.video.poster || '', controls: true, playsInline: true, preload: 'none' });
+      v.setAttribute('aria-label', p.video.caption || p.title);
+      fig.append(v, el('figcaption', '', p.video.caption || '')); box.append(fig);
+    }
     const body = el('div', 'body');
     (p.body || '').split(/\n\s*\n/).filter(Boolean).forEach(part => {
       let ul;

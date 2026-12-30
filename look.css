@@ -105,3 +105,9 @@ h2{font-size:var(--t2);line-height:1.28;letter-spacing:-.03em}
 @media(forced-colors:active){h1,h1 span,h2,.page-h,.phone,.num,.roots p,.sp-back strong{background:none!important;color:CanvasText!important;filter:none!important}}
 @media print{h1,h1 span,h2,.page-h,.phone,.num,.roots p,.sp-back strong{background:none!important;color:#1a1d30!important;filter:none!important}}
 .btn[hidden]{display:none}
+
+/* 글 안의 세로 이미지(초청장 등)와 영상 */
+.post img.tall{display:block;width:auto;max-width:min(100%,460px)}
+.post .film{margin:0 0 26px}
+.post .film video{display:block;width:100%;aspect-ratio:16/9;background:var(--navy)}
+.post .film figcaption{margin-top:8px;font-size:16px;color:var(--slate)}

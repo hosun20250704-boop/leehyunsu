@@ -1,5 +1,26 @@
 window.POSTS = [
   {
+    "id": "20261230-1",
+    "date": "2026-12-30",
+    "type": "소식",
+    "dong": [],
+    "status": "",
+    "title": "북구요트협회 창립을 앞두고 구청장님을 만났습니다",
+    "summary": "북구요트협회 창립 취지와 주요 현안을 말씀드리는 뜻깊은 자리였습니다.",
+    "body": "북구요트협회는 금호강을 터전으로 주민과 청소년이 요트를 배우고 즐기는 생활체육 문화를 만들고자 합니다. 체험과 안전교육, 지역과의 협력으로 요트와 수상레저의 저변을 넓혀 갈 계획입니다.\n\n창립식 안내\n- 일시: 2027년 1월 9일(토) 오후 5시\n- 장소: 라온웨딩(구 강북컨벤션) 5층\n- 주소: 대구 북구 칠곡중앙대로 59",
+    "images": [
+      "images/posts/20261230-yacht-1.webp",
+      "images/posts/20261230-yacht-2.webp",
+      "images/posts/20261230-yacht-invite.webp"
+    ],
+    "video": {
+      "src": "videos/bukgu-yacht.mp4",
+      "poster": "images/posts/20261230-yacht-poster.webp",
+      "caption": "북구요트협회 홍보 영상 (AI로 제작, 1분 20초)"
+    },
+    "links": []
+  },
+  {
     "id": "20261219-1",
     "date": "2026-12-19",
     "type": "동네 현안",

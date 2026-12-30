@@ -1,5 +1,6 @@
 // 사진첩. 새 사진은 맨 위에 한 줄을 추가하세요.
 window.PHOTOS = [
+  { "src": "images/posts/20261230-yacht-2.webp", "caption": "북구요트협회 창립 관련 북구청장 면담, 2026년 12월" },
   { "src": "images/posts/20261219-concert-3.webp", "caption": "복현2동 송년자선음악회, 2026년 12월" },
   { "src": "images/posts/20261212-danang-1.webp", "caption": "다낭국제스마트폰영화제, 2026년 12월" },
   { "src": "images/posts/site-visit.webp", "caption": "우재준 국회의원과 복현동 골든프라자 현장 방문" },
