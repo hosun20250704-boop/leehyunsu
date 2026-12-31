@@ -18,7 +18,8 @@ window.POSTS = [
       "poster": "images/posts/20261230-yacht-poster.webp",
       "caption": "북구요트협회 홍보 영상 (AI로 제작, 1분 20초)"
     },
-    "links": []
+    "links": [],
+    "page": true
   },
   {
     "id": "20261219-1",
@@ -41,7 +42,8 @@ window.POSTS = [
         "label": "한스경제 기사",
         "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896886"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20261212-1",
@@ -61,7 +63,8 @@ window.POSTS = [
         "label": "인사이드비나 기사",
         "url": "https://www.insidevina.com/news/articleView.html?idxno=44471"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20261204-1",
@@ -84,7 +87,8 @@ window.POSTS = [
         "label": "세계일보 기사",
         "url": "https://www.segye.com/newsView/20261204512714"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20261203-1",
@@ -103,7 +107,8 @@ window.POSTS = [
         "label": "이로운넷 기사",
         "url": "https://www.eroun.net/news/articleView.html?idxno=97516"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20261101-1",
@@ -122,7 +127,8 @@ window.POSTS = [
         "label": "대경일보 기사",
         "url": "https://www.dkilbo.com/news/articleView.html?idxno=559187"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20261012-1",
@@ -145,7 +151,8 @@ window.POSTS = [
         "label": "본회의 회의록",
         "url": "https://www.bukgucouncil.daegu.kr/viewer/minutes.do?uid=6256&mem_sch=09090&con_idx_sch=30&schwrd="
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20261010-1",
@@ -164,7 +171,8 @@ window.POSTS = [
         "label": "경북일보 기사",
         "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4086708"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20260903-1",
@@ -183,7 +191,8 @@ window.POSTS = [
         "label": "대구일보 기사",
         "url": "https://www.idaegu.com/news/articleView.html?idxno=665446"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20260901-1",
@@ -208,7 +217,8 @@ window.POSTS = [
         "label": "경남포스트 기사",
         "url": "https://gyeongnampost.com/post/32bueMXi"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20260211-1",
@@ -230,7 +240,8 @@ window.POSTS = [
         "label": "이뉴스투데이 기사",
         "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2394180"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20250922-1",
@@ -249,7 +260,8 @@ window.POSTS = [
         "label": "이뉴스투데이 기사",
         "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2334574"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20250915-1",
@@ -266,7 +278,8 @@ window.POSTS = [
         "label": "이뉴스투데이 기사",
         "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2329696"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20250802-1",
@@ -280,7 +293,8 @@ window.POSTS = [
     "images": [
       "images/posts/20250802-flood.webp"
     ],
-    "links": []
+    "links": [],
+    "page": true
   },
   {
     "id": "20250725-1",
@@ -295,7 +309,8 @@ window.POSTS = [
       "images/posts/20250725-deaf-1.webp",
       "images/posts/20250725-deaf-2.webp"
     ],
-    "links": []
+    "links": [],
+    "page": true
   },
   {
     "id": "20250618-1",
@@ -312,7 +327,8 @@ window.POSTS = [
         "label": "북구의회 보도자료",
         "url": "https://bukgucouncil.daegu.kr/kr/pressDataBBSview.do?flag=all&list_style=&mem_sch=&page=2&schwrd=&sess_sch=&th_sch=&uid=FAE88C0915C0D8F32F18B00A29554F54&wTh="
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20250611-1",
@@ -326,7 +342,8 @@ window.POSTS = [
     "images": [
       "images/posts/20250611-meeting.webp"
     ],
-    "links": []
+    "links": [],
+    "page": true
   },
   {
     "id": "20240816-1",
@@ -343,7 +360,8 @@ window.POSTS = [
         "label": "본회의 회의록",
         "url": "https://clik.nanet.go.kr/minutes/viewer.do?collection=minutes&DOCID=CLIKC755034894755077"
       }
-    ]
+    ],
+    "page": true
   },
   {
     "id": "20240220-1",
@@ -360,6 +378,7 @@ window.POSTS = [
         "label": "위원회 회의록",
         "url": "https://bukgucouncil.daegu.kr/viewer/minutes.do?mem_sch=08080&schwrd=&uid=5039"
       }
-    ]
+    ],
+    "page": true
   }
 ];

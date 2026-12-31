@@ -81,7 +81,7 @@ const DONGS = {
 };
 const WORK = ['5분 발언', '조례', '수상', '현장'];
 const day = d => { const [y, m, dd] = d.split('-').map(Number); return `${y}년 ${m}월 ${dd}일`; };
-const href = p => `post.html?id=${encodeURIComponent(p.id)}`;
+const href = p => p.page ? `p-${p.id}.html` : `post.html?id=${encodeURIComponent(p.id)}`;
 const meta = (p, kind = p.type) => {
   const m = el('span', 'meta');
   m.append(el('b', '', kind), ' ', day(p.date));
@@ -175,13 +175,14 @@ if ($('[data-dongtabs]')) {
 // 글 보기
 if ($('[data-post]')) {
   const box = $('[data-post]');
-  const i = POSTS.findIndex(p => p.id === new URLSearchParams(location.search).get('id'));
+  const i = POSTS.findIndex(p => p.id === (box.dataset.post || new URLSearchParams(location.search).get('id')));
+  box.textContent = '';
   if (i < 0) {
     const a = el('a', 'btn', '소식 모두 보기'); a.href = 'news.html';
     box.append(el('h1', '', '글을 찾을 수 없습니다'), a);
   } else {
     const p = POSTS[i];
-    document.title = p.title + ' | 동네청년 이현수';
+    document.title = p.title + ' | 이현수 대구 북구의원';
     const canon = $('link[rel=canonical]'); if (canon) canon.href = new URL(href(p), canon.href).href;
     const m = meta(p); if (p.dong.length) m.append(' ' + p.dong.join(', ')); if (p.status) m.append(' (' + p.status + ')');
     box.append(m, el('h1', '', p.title), el('p', 'lead', p.summary));
